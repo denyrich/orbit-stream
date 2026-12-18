@@ -1,0 +1,23 @@
+{
+  "bin": {
+    "orbit-stream": "cli/stream.mjs"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "^17.5.0"
+  },
+  "description": "Per-second salary streaming for remote workers and AI agents on Stellar \u2014 Soroban contract + demo CLI",
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "name": "orbit-stream",
+  "scripts": {
+    "build:contract": "stellar contract build",
+    "demo": "node cli/stream.mjs demo",
+    "deploy:testnet": "node scripts/deploy.mjs",
+    "test": "node --test cli/*.test.mjs",
+    "test:contract": "cargo test"
+  },
+  "type": "module",
+  "version": "0.1.0"
+}

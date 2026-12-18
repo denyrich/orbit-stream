@@ -1,0 +1,61 @@
+{
+  "network": "testnet",
+  "contractId": "CBYEODKEYTY2I5UDZ3I2OOI7IDA2WMYLKA4HJYETIYFL2QIRDZJ5UIFF",
+  "contractExplorer": "https://stellar.expert/explorer/testnet/contract/CBYEODKEYTY2I5UDZ3I2OOI7IDA2WMYLKA4HJYETIYFL2QIRDZJ5UIFF",
+  "token": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+  "sender": "GBU7OYDXLXE6DQXTLBU26UBU4ZJBUD253IFZYQWIXETTA2EGFLFVOHQU",
+  "recipient": "GAREQ2PTOTHMVWNW26USPGV6NKS2MR4W7AF3SCUIDBA56SYDSJTYYYDY",
+  "streamId": 0,
+  "window": {
+    "start": 1797580588,
+    "end": 1797580768,
+    "extendedEnd": 1797580948
+  },
+  "steps": [
+    {
+      "step": "create 10 XLM / 180s",
+      "hash": "63e8575bb567cf1fd44387c43a41e295d1a2893828171e470e2643c56e4e82b9",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/63e8575bb567cf1fd44387c43a41e295d1a2893828171e470e2643c56e4e82b9",
+      "ledger": 6311383,
+      "returnValue": "0"
+    },
+    {
+      "step": "withdraw accrued",
+      "accruedBeforeWithdrawStroops": "20555555",
+      "hash": "f7ae956efcd34794b51cb3c64045ec8fa26d175fc49a06a19314399df9cc588e",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/f7ae956efcd34794b51cb3c64045ec8fa26d175fc49a06a19314399df9cc588e",
+      "ledger": 6311395,
+      "returnValue": "23333333"
+    },
+    {
+      "step": "top_up +5 XLM, extend +180s",
+      "hash": "4b8c22f1ebb4e9b1e418e048a7a30699f083c56d2abf133c424f2a6d9c8f474a",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/4b8c22f1ebb4e9b1e418e048a7a30699f083c56d2abf133c424f2a6d9c8f474a",
+      "ledger": 6311396,
+      "returnValue": null
+    },
+    {
+      "step": "cancel (split)",
+      "hash": "2647767b3de497ca5314e8f16281de2045708ca47283e2b73de60a81deaae9f9",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/2647767b3de497ca5314e8f16281de2045708ca47283e2b73de60a81deaae9f9",
+      "ledger": 6311401,
+      "returnValue": [
+        "12673056",
+        "113993611"
+      ]
+    }
+  ],
+  "finalStream": {
+    "checkpoint_accrued": "26111111",
+    "checkpoint_time": "1797580635",
+    "end": "1797580948",
+    "recipient": "GAREQ2PTOTHMVWNW26USPGV6NKS2MR4W7AF3SCUIDBA56SYDSJTYYYDY",
+    "sender": "GBU7OYDXLXE6DQXTLBU26UBU4ZJBUD253IFZYQWIXETTA2EGFLFVOHQU",
+    "start": "1797580588",
+    "status": "Cancelled",
+    "token": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+    "total": "150000000",
+    "withdrawn": "36006389"
+  },
+  "ranAt": "2026-12-18T07:57:40.744Z"
+}

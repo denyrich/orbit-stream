@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OrbitStream — Stellar testnet proof</title>
+<style>body{font-family:system-ui,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.55;color:#111;background:#fff}
+code{word-break:break-all}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ddd;padding:8px;text-align:left}
+@media(prefers-color-scheme:dark){body{background:#111;color:#eee}td,th{border-color:#333}a{color:#7cc4ff}}</style></head>
+<body>
+<h1>OrbitStream — per-second salary streaming on Stellar</h1>
+<p>Get paid every second, not every month. A Soroban contract streaming
+SEP-41 tokens linearly over time: withdraw accrued value anytime, top up
+with checkpointed accrual, cancel with an earned/unstreamed split.</p>
+<p>Contract (testnet):
+<a href="https://stellar.expert/explorer/testnet/contract/CBYEODKEYTY2I5UDZ3I2OOI7IDA2WMYLKA4HJYETIYFL2QIRDZJ5UIFF"><code>CBYEODKEYTY2I5UDZ3I2OOI7IDA2WMYLKA4HJYETIYFL2QIRDZJ5UIFF</code></a></p>
+<h2>Demo lifecycle — verify every step</h2>
+<table>
+<tr><th>Step</th><th>Result</th><th>Transaction</th></tr>
+<tr><td>create 10 XLM / 180s</td><td>stream #0</td>
+<td><a href="https://stellar.expert/explorer/testnet/tx/63e8575bb567cf1fd44387c43a41e295d1a2893828171e470e2643c56e4e82b9">63e8575bb567…</a></td></tr>
+<tr><td>withdraw accrued</td><td>2.3333333 XLM → recipient</td>
+<td><a href="https://stellar.expert/explorer/testnet/tx/f7ae956efcd34794b51cb3c64045ec8fa26d175fc49a06a19314399df9cc588e">f7ae956efcd3…</a></td></tr>
+<tr><td>top_up +5 XLM, extend</td><td>total 15 XLM</td>
+<td><a href="https://stellar.expert/explorer/testnet/tx/4b8c22f1ebb4e9b1e418e048a7a30699f083c56d2abf133c424f2a6d9c8f474a">4b8c22f1ebb4…</a></td></tr>
+<tr><td>cancel (split)</td><td>1.2673056 → recipient, 11.3993611 → sender</td>
+<td><a href="https://stellar.expert/explorer/testnet/tx/2647767b3de497ca5314e8f16281de2045708ca47283e2b73de60a81deaae9f9">2647767b3de4…</a></td></tr>
+</table>
+<p>Recipient total 3.6006389 XLM + sender reclaim 11.3993611 XLM = 15 XLM
+exactly. Source: <a href="https://github.com/denyrich/orbit-stream">github.com/denyrich/orbit-stream</a></p>
+</body></html>
